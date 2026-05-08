@@ -1,0 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Montserrat", sans-serif;
+
+  --color-bone: #F9F6EE;
+  --color-sky-blue: #87CEEB;
+  --color-deep-blue: #2C3E50;
+  
+  /* Material style variables from prompt images */
+  --color-background: #F9F6EE; /* Bone White */
+  --color-on-background: #2C3E50; /* Deep Blue */
+  --color-primary: #2C3E50;
+  --color-secondary: #87CEEB; /* Sky Blue */
+  --color-on-secondary: #ffffff;
+  --color-surface: #ffffff;
+  --color-surface-variant: #e5e2e0;
+  --color-surface-container: #f1edeb;
+  --color-surface-container-highest: #e5e2e0;
+}
+
+@layer base {
+  body {
+    @apply bg-background text-on-background font-sans;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display font-bold;
+  }
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
